@@ -8,9 +8,8 @@
 |---|---|
 | `.github/workflows/run_experiment.yml` | 実行用の workflow。宣言が指定する commit を取り出して実験を実行し、観測したものを、artifact（`run-output`）に入れる |
 | `.github/workflows/verify_claims.yml` | 検証用の workflow。検証器から値を取り、Lean で各 claim を判定し、結果を、artifact（`verified-values`）に入れる |
-| `.claude/settings.json` | agent の hook の設定。道具を使う前と、応答を終えるときに、ログのハッシュチェーンの値を、このリポジトリのブランチ `agent-log-anchors` に足す |
+| `.claude/settings.json` | agent の hook の設定。道具を使う前と、応答を終えるときに、ログの増えた分（生ログ）と、ハッシュチェーンの値を、このリポジトリのブランチ `agent-log` に足す |
 | `formal/lean/` | Lean のプロジェクトの設定（Lean の版、Mathlib の版） |
-| `agent_logs/` | agent のログの置き場（`collect-agent-logs` が、gzip で写す） |
 
 検証機構の commit は、2 つの workflow と、hook の設定の、合わせて 3 か所に書いてある。上げるときは、3 か所とも変える。
 
@@ -25,7 +24,7 @@
 
 ## 始め方
 
-agent の最初の道具の呼び出しから、hook が動くようにする。そのために、リポジトリを作って clone するまでは、agent の会話の外で行う。
+agent の最初の道具の呼び出しから、hook が動くようにする。そのために、リポジトリを作って clone するまでは、agent の会話の外で行う。agent のログは、会話の全部が、リポジトリのブランチ `agent-log` に入る。
 
 1. このテンプレートから、リポジトリを作り、clone する。
 2. clone したフォルダで、agent を起動する（hook の設定は、そのフォルダの `.claude/settings.json` から読まれる）。
