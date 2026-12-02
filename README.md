@@ -20,7 +20,7 @@
 | 宣言 | `formal/claims.json` |
 | 実行の設定 | `formal/execution.json` |
 | 実験コードと、その依存 | `src/`、`pyproject.toml`、`uv.lock` |
-| LLM の鍵（LLM as a judge を使うとき） | リポジトリの secret（`RIKYU_API_KEY` か `VERCEL_AI_GATEWAY_API_KEY`） |
+| LLM の鍵（LLM as a judge を使うとき、実験で LLM を呼ぶとき） | リポジトリの secret（`RIKYU_API_KEY` か `VERCEL_AI_GATEWAY_API_KEY`。実験で呼ぶ鍵は、中継だけが使う） |
 
 ## 始め方
 
