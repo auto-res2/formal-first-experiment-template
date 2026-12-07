@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "{ cd \"$HOME\" && uv run --quiet --no-project --with 'git+https://github.com/auto-res2/formal-first-verification@bdbfcb5e670d7ef339c9fbf37fe653cf5a884f38' python -m formal_first_verification.observation.agent_log_hook; } 2>>\"$HOME/.cache/formal-first-verification/hook-errors.log\" || true"
+            "command": "{ cd \"$HOME\" && uv run --quiet --no-project --with 'git+https://github.com/auto-res2/formal-first-verification@64a2041ad87d0fb324249816aa0e824c88e59ef8' python -m formal_first_verification.observation.agent_log_hook; } 2>>\"$HOME/.cache/formal-first-verification/hook-errors.log\" || true"
           }
         ]
       }
@@ -16,7 +16,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "{ cd \"$HOME\" && uv run --quiet --no-project --with 'git+https://github.com/auto-res2/formal-first-verification@bdbfcb5e670d7ef339c9fbf37fe653cf5a884f38' python -m formal_first_verification.observation.agent_log_hook; } 2>>\"$HOME/.cache/formal-first-verification/hook-errors.log\" || true"
+            "command": "{ cd \"$HOME\" && uv run --quiet --no-project --with 'git+https://github.com/auto-res2/formal-first-verification@64a2041ad87d0fb324249816aa0e824c88e59ef8' python -m formal_first_verification.observation.agent_log_hook; } 2>>\"$HOME/.cache/formal-first-verification/hook-errors.log\" || true"
           }
         ]
       }
