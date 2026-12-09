@@ -11,6 +11,7 @@ formal/lean/Spec.lean
 formal/lean/Specifications.lean
 # 論文のビルドでできるもの（values.tex は、workflow が formal/claims.json から作る）
 paper/values.tex
+paper/review.tex
 paper/*.aux
 paper/*.log
 paper/*.dvi

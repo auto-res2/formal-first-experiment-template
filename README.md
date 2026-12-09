@@ -8,8 +8,9 @@
 |---|---|
 | `.github/workflows/run_experiment.yml` | 実行用の workflow。宣言が指定する commit を取り出して実験を実行し、観測したものを、artifact（`run-output`）に入れる |
 | `.github/workflows/verify_claims.yml` | 検証用の workflow。検証器から値を取り、Lean で、メインの主張（C01）と、その下の主張を判定し、結果を、artifact（`verified-values`）に入れる |
-| `.github/workflows/build_paper.yml` | 論文のビルド用の workflow。論文の埋め込みの定義を、`formal/claims.json` から作り、PDF をビルドして、artifact（`paper`）に入れる |
+| `.github/workflows/build_paper.yml` | 論文のビルド用の workflow。論文の埋め込みの定義を、`formal/claims.json` から作り、PDF をビルドして、artifact（`paper`）に入れる。開発用の版（文の終わりに番号を付け、埋め込みの無い文を赤にしたもの）もビルドして、artifact（`paper-review-view`）に入れる |
 | `.github/workflows/verify_paper.yml` | 論文の検証用の workflow。Lean で、論文の主張（P01）と、その下の主張を判定し、結果を、artifact（`verified-paper`）に入れる |
+| `AGENTS.md` | 研究を進める agent が、最初に読むもの（進め方と、守ること）。`CLAUDE.md` は、これを読むよう指すだけ |
 | `.claude/settings.json` | agent の hook の設定。道具を使う前と、応答を終えるときに、ログの増えた分（生ログ）と、ハッシュチェーンの値を、このリポジトリのブランチ `agent-log` に足す |
 | `formal/verification_mechanism.txt` | 検証機構の commit。workflow と hook は、ここから読む |
 | `formal/lean/` | Lean のプロジェクトの設定（Lean の版、Mathlib の版） |
