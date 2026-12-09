@@ -9,3 +9,10 @@ formal/lean/Candidates.lean
 # claims.json から生成する
 formal/lean/Spec.lean
 formal/lean/Specifications.lean
+# 論文のビルドでできるもの（values.tex は、workflow が formal/claims.json から作る）
+paper/values.tex
+paper/*.aux
+paper/*.log
+paper/*.dvi
+paper/*.out
+paper/*.pdf

@@ -14,10 +14,6 @@ on:
 permissions:
   contents: read
 
-env:
-  # 検証機構。commit で指す
-  VERIFICATION: git+https://github.com/auto-res2/formal-first-verification@8d0ae602143350bbb31a03ab71e5addd30e0cbef
-
 jobs:
   run:
     runs-on: ubuntu-24.04
@@ -29,7 +25,7 @@ jobs:
           fetch-depth: 0
       - uses: astral-sh/setup-uv@v6
       # どの commit を実行するかは formal/claims.json、その commit で何を用意し、何を実行し、何を残すかは formal/execution.json が決める
-      - run: uv run --no-project --python 3.13 --with "$VERIFICATION" python -m formal_first_verification run ${{ inputs.mode }}
+      - run: uv run --no-project --python 3.13 --with-requirements formal/verification_mechanism.txt python -m formal_first_verification run ${{ inputs.mode }}
         env:
           # LLM の API の鍵（実験で LLM を呼ぶとき）。実験のプロセスには渡さず、中継（実験のプロセスの外）だけが使う
           RIKYU_API_KEY: ${{ secrets.RIKYU_API_KEY }}
